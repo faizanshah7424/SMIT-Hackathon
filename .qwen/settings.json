@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx *)",
+      "Bash(tasklist)",
+      "Bash(findstr *)",
+      "Bash(npm run *)",
+      "Bash(timeout *)",
+      "Bash(curl *)",
+      "Bash(python *)",
+      "Bash(pip install *)"
+    ]
+  },
+  "$version": 3
+}

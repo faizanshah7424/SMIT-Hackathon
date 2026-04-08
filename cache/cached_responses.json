@@ -1,0 +1,637 @@
+{
+  "stock_AAPL_5min": {
+    "data": {
+      "Meta Data": {
+        "1. Information": "Intraday (1d) 5m open, high, low, close prices and volume from Yahoo Finance",
+        "2. Symbol": "AAPL",
+        "3. Last Refreshed": "2026-04-08 10:15:00",
+        "4. Interval": "5min",
+        "5. Output Size": "Compact",
+        "6. Time Zone": "US/Eastern",
+        "7. Data Source": "Yahoo Finance (Fallback)"
+      },
+      "Time Series (5min)": {
+        "2026-04-08 09:30:00": {
+          "1. open": "258.5100",
+          "2. high": "258.5600",
+          "3. low": "256.6100",
+          "4. close": "257.9200",
+          "5. volume": "3066619"
+        },
+        "2026-04-08 09:35:00": {
+          "1. open": "257.9150",
+          "2. high": "258.0400",
+          "3. low": "256.7200",
+          "4. close": "256.7900",
+          "5. volume": "990720"
+        },
+        "2026-04-08 09:40:00": {
+          "1. open": "256.7900",
+          "2. high": "257.5500",
+          "3. low": "256.5300",
+          "4. close": "257.1750",
+          "5. volume": "831295"
+        },
+        "2026-04-08 09:45:00": {
+          "1. open": "257.2400",
+          "2. high": "258.7600",
+          "3. low": "257.1200",
+          "4. close": "258.6434",
+          "5. volume": "782141"
+        },
+        "2026-04-08 09:50:00": {
+          "1. open": "258.6201",
+          "2. high": "258.6800",
+          "3. low": "257.8908",
+          "4. close": "258.2700",
+          "5. volume": "641296"
+        },
+        "2026-04-08 09:55:00": {
+          "1. open": "258.2200",
+          "2. high": "258.7500",
+          "3. low": "258.0800",
+          "4. close": "258.5200",
+          "5. volume": "683429"
+        },
+        "2026-04-08 10:00:00": {
+          "1. open": "258.5050",
+          "2. high": "259.1300",
+          "3. low": "258.2700",
+          "4. close": "258.8550",
+          "5. volume": "790893"
+        },
+        "2026-04-08 10:05:00": {
+          "1. open": "258.8950",
+          "2. high": "259.7499",
+          "3. low": "258.5180",
+          "4. close": "259.3500",
+          "5. volume": "658946"
+        },
+        "2026-04-08 10:10:00": {
+          "1. open": "259.3800",
+          "2. high": "259.4650",
+          "3. low": "258.8350",
+          "4. close": "258.8500",
+          "5. volume": "504624"
+        },
+        "2026-04-08 10:15:00": {
+          "1. open": "258.8460",
+          "2. high": "259.1175",
+          "3. low": "258.7050",
+          "4. close": "258.8142",
+          "5. volume": "163116"
+        }
+      }
+    },
+    "source": "yahoo",
+    "cached_at": 1775657840.7865996,
+    "expires_at": 1775658440.7865996,
+    "ttl_seconds": 600
+  },
+  "stock_MSFT_5min": {
+    "data": {
+      "Meta Data": {
+        "1. Information": "Intraday (1d) 5m open, high, low, close prices and volume from Yahoo Finance",
+        "2. Symbol": "MSFT",
+        "3. Last Refreshed": "2026-04-08 10:15:00",
+        "4. Interval": "5min",
+        "5. Output Size": "Compact",
+        "6. Time Zone": "US/Eastern",
+        "7. Data Source": "Yahoo Finance (Fallback)"
+      },
+      "Time Series (5min)": {
+        "2026-04-08 09:30:00": {
+          "1. open": "384.9800",
+          "2. high": "385.0000",
+          "3. low": "381.6100",
+          "4. close": "381.8000",
+          "5. volume": "3311430"
+        },
+        "2026-04-08 09:35:00": {
+          "1. open": "381.7800",
+          "2. high": "382.1600",
+          "3. low": "380.3000",
+          "4. close": "380.6500",
+          "5. volume": "844047"
+        },
+        "2026-04-08 09:40:00": {
+          "1. open": "380.6300",
+          "2. high": "380.7000",
+          "3. low": "378.5450",
+          "4. close": "378.5600",
+          "5. volume": "728834"
+        },
+        "2026-04-08 09:45:00": {
+          "1. open": "378.5700",
+          "2. high": "380.2200",
+          "3. low": "378.2500",
+          "4. close": "380.2000",
+          "5. volume": "562688"
+        },
+        "2026-04-08 09:50:00": {
+          "1. open": "380.2000",
+          "2. high": "380.2200",
+          "3. low": "378.9600",
+          "4. close": "379.1175",
+          "5. volume": "371326"
+        },
+        "2026-04-08 09:55:00": {
+          "1. open": "379.0900",
+          "2. high": "379.6400",
+          "3. low": "378.8600",
+          "4. close": "379.1000",
+          "5. volume": "343316"
+        },
+        "2026-04-08 10:00:00": {
+          "1. open": "379.1100",
+          "2. high": "379.4100",
+          "3. low": "378.7300",
+          "4. close": "379.1600",
+          "5. volume": "406443"
+        },
+        "2026-04-08 10:05:00": {
+          "1. open": "379.1301",
+          "2. high": "379.4900",
+          "3. low": "378.3000",
+          "4. close": "378.7000",
+          "5. volume": "352706"
+        },
+        "2026-04-08 10:10:00": {
+          "1. open": "378.7400",
+          "2. high": "379.3900",
+          "3. low": "378.5400",
+          "4. close": "378.5800",
+          "5. volume": "297472"
+        },
+        "2026-04-08 10:15:00": {
+          "1. open": "378.6000",
+          "2. high": "379.5500",
+          "3. low": "378.5950",
+          "4. close": "379.0450",
+          "5. volume": "228055"
+        }
+      }
+    },
+    "source": "yahoo",
+    "cached_at": 1775657947.8617063,
+    "expires_at": 1775658547.8617063,
+    "ttl_seconds": 600
+  },
+  "stock_GOOGL_5min": {
+    "data": {
+      "Meta Data": {
+        "1. Information": "Intraday (1d) 5m open, high, low, close prices and volume from Yahoo Finance",
+        "2. Symbol": "GOOGL",
+        "3. Last Refreshed": "2026-04-08 10:15:00",
+        "4. Interval": "5min",
+        "5. Output Size": "Compact",
+        "6. Time Zone": "US/Eastern",
+        "7. Data Source": "Yahoo Finance (Fallback)"
+      },
+      "Time Series (5min)": {
+        "2026-04-08 09:30:00": {
+          "1. open": "320.4450",
+          "2. high": "322.0150",
+          "3. low": "317.3500",
+          "4. close": "318.0900",
+          "5. volume": "4182917"
+        },
+        "2026-04-08 09:35:00": {
+          "1. open": "318.0500",
+          "2. high": "318.1600",
+          "3. low": "316.2550",
+          "4. close": "317.9000",
+          "5. volume": "1000648"
+        },
+        "2026-04-08 09:40:00": {
+          "1. open": "317.9300",
+          "2. high": "318.4900",
+          "3. low": "317.6150",
+          "4. close": "317.7800",
+          "5. volume": "710774"
+        },
+        "2026-04-08 09:45:00": {
+          "1. open": "317.7000",
+          "2. high": "319.0600",
+          "3. low": "317.1400",
+          "4. close": "317.9900",
+          "5. volume": "703152"
+        },
+        "2026-04-08 09:50:00": {
+          "1. open": "317.9700",
+          "2. high": "318.0300",
+          "3. low": "315.3150",
+          "4. close": "315.9200",
+          "5. volume": "643952"
+        },
+        "2026-04-08 09:55:00": {
+          "1. open": "315.9250",
+          "2. high": "316.4000",
+          "3. low": "315.6200",
+          "4. close": "315.6200",
+          "5. volume": "489850"
+        },
+        "2026-04-08 10:00:00": {
+          "1. open": "315.6100",
+          "2. high": "316.7200",
+          "3. low": "315.5600",
+          "4. close": "315.6000",
+          "5. volume": "547774"
+        },
+        "2026-04-08 10:05:00": {
+          "1. open": "315.6700",
+          "2. high": "315.7600",
+          "3. low": "315.0200",
+          "4. close": "315.3650",
+          "5. volume": "494432"
+        },
+        "2026-04-08 10:10:00": {
+          "1. open": "315.4599",
+          "2. high": "315.9350",
+          "3. low": "315.1900",
+          "4. close": "315.7000",
+          "5. volume": "388422"
+        },
+        "2026-04-08 10:15:00": {
+          "1. open": "315.7200",
+          "2. high": "316.5850",
+          "3. low": "315.6400",
+          "4. close": "316.5550",
+          "5. volume": "319082"
+        }
+      }
+    },
+    "source": "yahoo",
+    "cached_at": 1775657990.3084853,
+    "expires_at": 1775658590.3084853,
+    "ttl_seconds": 600
+  },
+  "weather_Paris": {
+    "data": {
+      "coord": {
+        "lon": 2.3488,
+        "lat": 48.8534
+      },
+      "weather": [
+        {
+          "id": 800,
+          "main": "Clear",
+          "description": "clear sky",
+          "icon": "01d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 25.15,
+        "feels_like": 24.5,
+        "temp_min": 24.1,
+        "temp_max": 26.71,
+        "pressure": 1021,
+        "humidity": 30,
+        "sea_level": 1021,
+        "grnd_level": 1012
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 3.09,
+        "deg": 80
+      },
+      "clouds": {
+        "all": 0
+      },
+      "dt": 1775657554,
+      "sys": {
+        "type": 2,
+        "id": 2012208,
+        "country": "FR",
+        "sunrise": 1775625241,
+        "sunset": 1775673034
+      },
+      "timezone": 7200,
+      "id": 2988507,
+      "name": "Paris",
+      "cod": 200
+    },
+    "source": "openweathermap",
+    "cached_at": 1775658010.889506,
+    "expires_at": 1775658610.889506,
+    "ttl_seconds": 600
+  },
+  "stock_TSLA_5min": {
+    "data": {
+      "Meta Data": {
+        "1. Information": "Intraday (1d) 5m open, high, low, close prices and volume from Yahoo Finance",
+        "2. Symbol": "TSLA",
+        "3. Last Refreshed": "2026-04-08 10:20:00",
+        "4. Interval": "5min",
+        "5. Output Size": "Compact",
+        "6. Time Zone": "US/Eastern",
+        "7. Data Source": "Yahoo Finance (Fallback)"
+      },
+      "Time Series (5min)": {
+        "2026-04-08 09:30:00": {
+          "1. open": "363.7950",
+          "2. high": "364.5000",
+          "3. low": "353.3600",
+          "4. close": "356.1841",
+          "5. volume": "8096910"
+        },
+        "2026-04-08 09:35:00": {
+          "1. open": "356.2150",
+          "2. high": "357.0000",
+          "3. low": "355.1700",
+          "4. close": "355.3200",
+          "5. volume": "1803761"
+        },
+        "2026-04-08 09:40:00": {
+          "1. open": "355.3100",
+          "2. high": "356.3965",
+          "3. low": "354.2101",
+          "4. close": "354.9099",
+          "5. volume": "1711583"
+        },
+        "2026-04-08 09:45:00": {
+          "1. open": "354.9000",
+          "2. high": "357.0600",
+          "3. low": "354.8400",
+          "4. close": "356.4631",
+          "5. volume": "1537050"
+        },
+        "2026-04-08 09:50:00": {
+          "1. open": "356.4500",
+          "2. high": "356.4571",
+          "3. low": "354.5493",
+          "4. close": "354.8435",
+          "5. volume": "1312919"
+        },
+        "2026-04-08 09:55:00": {
+          "1. open": "354.8200",
+          "2. high": "355.1100",
+          "3. low": "352.6000",
+          "4. close": "353.0200",
+          "5. volume": "1596335"
+        },
+        "2026-04-08 10:00:00": {
+          "1. open": "353.0200",
+          "2. high": "354.4900",
+          "3. low": "351.7000",
+          "4. close": "351.9600",
+          "5. volume": "1538662"
+        },
+        "2026-04-08 10:05:00": {
+          "1. open": "351.9501",
+          "2. high": "353.1383",
+          "3. low": "351.1903",
+          "4. close": "351.5000",
+          "5. volume": "1159553"
+        },
+        "2026-04-08 10:10:00": {
+          "1. open": "351.4900",
+          "2. high": "351.7400",
+          "3. low": "350.7100",
+          "4. close": "350.9650",
+          "5. volume": "1181960"
+        },
+        "2026-04-08 10:15:00": {
+          "1. open": "350.9700",
+          "2. high": "351.9000",
+          "3. low": "349.6900",
+          "4. close": "349.9800",
+          "5. volume": "1253087"
+        },
+        "2026-04-08 10:20:00": {
+          "1. open": "349.7200",
+          "2. high": "349.7200",
+          "3. low": "349.7200",
+          "4. close": "349.7200",
+          "5. volume": "0"
+        }
+      }
+    },
+    "source": "yahoo",
+    "cached_at": 1775658030.194219,
+    "expires_at": 1775658630.194219,
+    "ttl_seconds": 600
+  },
+  "stock_BTC_5min": {
+    "data": {
+      "Meta Data": {
+        "1. Information": "Intraday (1d) 5m open, high, low, close prices and volume from Yahoo Finance",
+        "2. Symbol": "BTC",
+        "3. Last Refreshed": "2026-04-08 10:20:00",
+        "4. Interval": "5min",
+        "5. Output Size": "Compact",
+        "6. Time Zone": "US/Eastern",
+        "7. Data Source": "Yahoo Finance (Fallback)"
+      },
+      "Time Series (5min)": {
+        "2026-04-08 09:30:00": {
+          "1. open": "32.1000",
+          "2. high": "32.1200",
+          "3. low": "31.8600",
+          "4. close": "31.9100",
+          "5. volume": "144589"
+        },
+        "2026-04-08 09:35:00": {
+          "1. open": "31.8900",
+          "2. high": "31.9250",
+          "3. low": "31.7500",
+          "4. close": "31.7500",
+          "5. volume": "53643"
+        },
+        "2026-04-08 09:40:00": {
+          "1. open": "31.7600",
+          "2. high": "31.7800",
+          "3. low": "31.6900",
+          "4. close": "31.7100",
+          "5. volume": "62779"
+        },
+        "2026-04-08 09:45:00": {
+          "1. open": "31.7050",
+          "2. high": "31.8400",
+          "3. low": "31.6700",
+          "4. close": "31.8275",
+          "5. volume": "95002"
+        },
+        "2026-04-08 09:50:00": {
+          "1. open": "31.8200",
+          "2. high": "31.8400",
+          "3. low": "31.6600",
+          "4. close": "31.6600",
+          "5. volume": "59454"
+        },
+        "2026-04-08 09:55:00": {
+          "1. open": "31.6700",
+          "2. high": "31.7150",
+          "3. low": "31.6300",
+          "4. close": "31.6600",
+          "5. volume": "36972"
+        },
+        "2026-04-08 10:00:00": {
+          "1. open": "31.6800",
+          "2. high": "31.7300",
+          "3. low": "31.6700",
+          "4. close": "31.6700",
+          "5. volume": "19194"
+        },
+        "2026-04-08 10:05:00": {
+          "1. open": "31.6700",
+          "2. high": "31.7150",
+          "3. low": "31.5600",
+          "4. close": "31.5750",
+          "5. volume": "49590"
+        },
+        "2026-04-08 10:10:00": {
+          "1. open": "31.5700",
+          "2. high": "31.6600",
+          "3. low": "31.5550",
+          "4. close": "31.6400",
+          "5. volume": "28309"
+        },
+        "2026-04-08 10:15:00": {
+          "1. open": "31.6300",
+          "2. high": "31.6950",
+          "3. low": "31.5900",
+          "4. close": "31.6000",
+          "5. volume": "14623"
+        },
+        "2026-04-08 10:20:00": {
+          "1. open": "31.5900",
+          "2. high": "31.6300",
+          "3. low": "31.5750",
+          "4. close": "31.6000",
+          "5. volume": "23953"
+        }
+      }
+    },
+    "source": "yahoo",
+    "cached_at": 1775658135.2661574,
+    "expires_at": 1775658735.2661574,
+    "ttl_seconds": 600
+  },
+  "stock_MSFT_30min": {
+    "data": {
+      "Meta Data": {
+        "1. Information": "Intraday (1d) 30m open, high, low, close prices and volume from Yahoo Finance",
+        "2. Symbol": "MSFT",
+        "3. Last Refreshed": "2026-04-08 10:00:00",
+        "4. Interval": "30min",
+        "5. Output Size": "Compact",
+        "6. Time Zone": "US/Eastern",
+        "7. Data Source": "Yahoo Finance (Fallback)"
+      },
+      "Time Series (30min)": {
+        "2026-04-08 09:30:00": {
+          "1. open": "384.9800",
+          "2. high": "385.0000",
+          "3. low": "378.2500",
+          "4. close": "379.1000",
+          "5. volume": "6161641"
+        },
+        "2026-04-08 10:00:00": {
+          "1. open": "379.1100",
+          "2. high": "379.5600",
+          "3. low": "378.3000",
+          "4. close": "378.6100",
+          "5. volume": "1569003"
+        }
+      }
+    },
+    "source": "yahoo",
+    "cached_at": 1775658258.6034987,
+    "expires_at": 1775658858.6034987,
+    "ttl_seconds": 600
+  },
+  "stock_PEP_30min": {
+    "data": {
+      "Meta Data": {
+        "1. Information": "Intraday (1d) 30m open, high, low, close prices and volume from Yahoo Finance",
+        "2. Symbol": "PEP",
+        "3. Last Refreshed": "2026-04-08 10:00:00",
+        "4. Interval": "30min",
+        "5. Output Size": "Compact",
+        "6. Time Zone": "US/Eastern",
+        "7. Data Source": "Yahoo Finance (Fallback)"
+      },
+      "Time Series (30min)": {
+        "2026-04-08 09:30:00": {
+          "1. open": "151.7528",
+          "2. high": "153.5122",
+          "3. low": "151.7528",
+          "4. close": "153.0000",
+          "5. volume": "940392"
+        },
+        "2026-04-08 10:00:00": {
+          "1. open": "153.0200",
+          "2. high": "153.7600",
+          "3. low": "152.7700",
+          "4. close": "153.1250",
+          "5. volume": "534258"
+        }
+      }
+    },
+    "source": "yahoo",
+    "cached_at": 1775658401.3204377,
+    "expires_at": 1775659001.3204377,
+    "ttl_seconds": 600
+  },
+  "stock_WFC_30min": {
+    "data": {
+      "Meta Data": {
+        "1. Information": "Intraday (1d) 30m open, high, low, close prices and volume from Yahoo Finance",
+        "2. Symbol": "WFC",
+        "3. Last Refreshed": "2026-04-08 10:00:00",
+        "4. Interval": "30min",
+        "5. Output Size": "Compact",
+        "6. Time Zone": "US/Eastern",
+        "7. Data Source": "Yahoo Finance (Fallback)"
+      },
+      "Time Series (30min)": {
+        "2026-04-08 09:30:00": {
+          "1. open": "84.5000",
+          "2. high": "85.7300",
+          "3. low": "84.2500",
+          "4. close": "85.1600",
+          "5. volume": "2006383"
+        },
+        "2026-04-08 10:00:00": {
+          "1. open": "85.1650",
+          "2. high": "85.3000",
+          "3. low": "84.8050",
+          "4. close": "84.8050",
+          "5. volume": "1032225"
+        }
+      }
+    },
+    "source": "yahoo",
+    "cached_at": 1775658470.476341,
+    "expires_at": 1775659070.476341,
+    "ttl_seconds": 600
+  },
+  "stock_FB_30min": {
+    "data": {
+      "Meta Data": {
+        "1. Information": "Intraday (1d) 30m open, high, low, close prices and volume from Yahoo Finance",
+        "2. Symbol": "FB",
+        "3. Last Refreshed": "2026-04-08 09:30:00",
+        "4. Interval": "30min",
+        "5. Output Size": "Compact",
+        "6. Time Zone": "US/Eastern",
+        "7. Data Source": "Yahoo Finance (Fallback)"
+      },
+      "Time Series (30min)": {
+        "2026-04-08 09:30:00": {
+          "1. open": "42.3497",
+          "2. high": "42.3497",
+          "3. low": "42.3497",
+          "4. close": "42.3497",
+          "5. volume": "0"
+        }
+      }
+    },
+    "source": "yahoo",
+    "cached_at": 1775658690.8232062,
+    "expires_at": 1775659290.8232062,
+    "ttl_seconds": 600
+  }
+}
